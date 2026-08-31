@@ -29,6 +29,10 @@ Search for any GitHub username and explore their profile information and public 
 * GitHub REST API
 * Vite
 
+## 🔎 Live
+
+https://github-profile-explorer-eta.vercel.app/
+
 ## 📸 Preview
 
 <img width="2524" height="1287" alt="image" src="https://github.com/user-attachments/assets/a0297a11-f946-4ecb-bbd2-9a1fa87eaaad" />
